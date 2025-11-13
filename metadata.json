@@ -1,0 +1,7 @@
+{
+  "name": "Nutricionista 24hrs",
+  "description": "Sua nutrição guiada pela inteligência artificial. Um aplicativo de rastreamento de calorias e nutrição que permite registrar refeições, estimar calorias e macros e receber orientação de IA.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
